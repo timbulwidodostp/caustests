@@ -1,6 +1,8 @@
 # caustests
 Granger Causality Tests Toda Yamamoto (1995) Use caustests With (In) R Software
 
+https://www.youtube.com/watch?v=0EFoQWFAiC8
+
 Olah Data Semarang
 
 WA: +6285227746673 (085227746673)
